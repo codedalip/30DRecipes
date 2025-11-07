@@ -1,0 +1,157 @@
+<resources>
+        <string name="app_name">30DRecipes</string>
+
+        <string name="dish1">Day 1:Spicy Paneer Tikka</string>
+        <string name="dish1description">Grilled paneer cubes marinated in yogurt and spices.</string>
+        <string name="dish1ingredients">Paneer, yogurt, ginger-garlic paste, chili powder, turmeric, garam masala, lemon juice, salt</string>
+        <string name="dish1instructions">Cut paneer into cubes. Mix yogurt with spices to form marinade. Coat paneer and let it rest for 1 hour. Grill or bake until golden. Serve hot with mint chutney.</string>
+
+        <string name="dish2">Day 2:Vegetable Pulao</string>
+        <string name="dish2description">Fragrant basmati rice cooked with mixed vegetables and spices.</string>
+        <string name="dish2ingredients">Basmati rice, mixed vegetables, onion, ginger-garlic paste, cumin, bay leaf, garam masala, salt</string>
+        <string name="dish2instructions">Sauté onion and ginger-garlic paste. Add spices and vegetables. Stir in soaked rice. Add water and cook until rice is fluffy. Garnish and serve with raita.</string>
+
+        <string name="dish3">Day 3: Chole Masala</string>
+        <string name="dish3description">Spicy and tangy North Indian chickpea curry.</string>
+        <string name="dish3ingredients">Chickpeas, onion, tomato, ginger-garlic paste, chole masala, turmeric, chili powder, salt</string>
+        <string name="dish3instructions">Cook chickpeas. Sauté onion, garlic, and tomatoes. Add spices and chickpeas. Simmer until thick. Garnish with coriander and serve with rice or bhature.</string>
+
+        <string name="dish4">Day 4: Creamy Mushroom Stroganoff</string>
+        <string name="dish4description">A rich and creamy mushroom based pasta dish, perfect for a comforting dinner.</string>
+        <string name="dish4ingredients">Mushroom, onion, garlic, sour cream or Greek yogurt, paprika, soy sauce, vegetable broth, butter or olive oil, salt and pepper, Pasta of choice.</string>
+        <string name="dish4instructions">Cook pasta as per instructions. Heat butter in a pan. Saute onions and garlic. Add mushrooms and cook until browned. Stir in paprika, soy sauce, and broth. Simmer for 5 to 7 minutes. Add sour cream, Mix well. Toss in the cooked pasta. Serve warm with herbs.</string>
+
+        <string name="dish5">Day 5: Vegetable Thai Curry</string>
+        <string name="dish5description">A rich, creamy Thai curry made with coconut milk, fresh vegetables, and aromatic spices.</string>
+        <string name="dish5ingredients">Mixed vegetables (bell pepper, zucchini, carrot, broccoli), Thai red or green curry paste, coconut milk, garlic, ginger, soy sauce, oil, salt, fresh basil (optional), cooked rice</string>
+        <string name="dish5instructions">Sauté garlic and ginger in oil. Add curry paste and cook for a minute. Pour in coconut milk and bring to a simmer. Add chopped vegetables and cook until tender. Add soy sauce and adjust seasoning. Garnish with basil and serve with rice.</string>
+
+        <string name="dish6">Day 6: Aloo Paratha</string>
+        <string name="dish6description">Crispy flatbread stuffed with spiced mashed potatoes.</string>
+        <string name="dish6ingredients">Whole wheat flour, potatoes, green chili, coriander, garam masala, cumin, salt</string>
+        <string name="dish6instructions">Make dough and mashed potato filling. Stuff and roll parathas. Cook on hot pan with ghee. Serve with yogurt or pickle.</string>
+
+        <string name="dish7">Day 7: Mediterranean Chickpea Salad</string>
+        <string name="dish7description">A protein-rich salad with chickpeas, veggies, and zesty dressing.</string>
+        <string name="dish7ingredients">Chickpeas, cucumber, tomato, red onion, feta cheese, lemon juice, olive oil, parsley</string>
+        <string name="dish7instructions">Mix chickpeas and veggies. Whisk dressing ingredients. Toss salad and chill before serving.</string>
+
+        <string name="dish8">Day 8: Veggie Fried Rice</string>
+        <string name="dish8description">Quick rice dish with sautéed vegetables and Asian seasonings.</string>
+        <string name="dish8ingredients">Cooked rice, carrot, peas, bell pepper, soy sauce, sesame oil, spring onions, garlic</string>
+        <string name="dish8instructions">Stir-fry garlic and veggies. Add rice, soy sauce, sesame oil. Toss and cook. Garnish with green onions.</string>
+
+        <string name="dish9">Day 9: Palak Paneer</string>
+        <string name="dish9description">Creamy spinach curry with soft paneer cubes.</string>
+        <string name="dish9ingredients">Spinach, paneer, onion, tomato, ginger-garlic paste, green chili, cumin, cream</string>
+        <string name="dish9instructions">Blanch and puree spinach. Sauté onion and spices. Add spinach and paneer. Simmer and finish with cream.</string>
+
+        <string name="dish10">Day 10: Mexican Veggie Tacos</string>
+        <string name="dish10description">Tacos filled with beans, corn, veggies, and fresh toppings.</string>
+        <string name="dish10ingredients">Tortillas, black beans, corn, bell pepper, tomato, avocado, lettuce, taco seasoning</string>
+        <string name="dish10instructions">Sauté beans, corn, and peppers. Warm tortillas. Fill and top with fresh veggies and sauces.</string>
+
+        <string name="dish11">Day 11: Broccoli Cheddar Soup</string>
+        <string name="dish11description">A creamy soup with broccoli and melted cheddar cheese.</string>
+        <string name="dish11ingredients">Broccoli, onion, garlic, flour, butter, milk, cheddar cheese, salt, pepper</string>
+        <string name="dish11instructions">Cook onion and garlic in butter. Add flour, milk, broccoli. Simmer and blend. Stir in cheese and serve.</string>
+
+        <string name="dish12">Day 12: South Indian Lemon Rice</string>
+        <string name="dish12description">South Indian rice dish with tangy lemon flavor and aromatic tempering.</string>
+        <string name="dish12ingredients">Cooked rice, mustard seeds, turmeric, green chili, peanuts, curry leaves, lemon juice</string>
+        <string name="dish12instructions">Temper mustard seeds, curry leaves, chili. Add turmeric and rice. Mix and add lemon juice. Serve warm.</string>
+
+        <string name="dish13">Day 13: Zucchini Fritters</string>
+        <string name="dish13description">Crispy savory fritters made from grated zucchini.</string>
+        <string name="dish13ingredients">Zucchini, chickpea flour, onion, green chili, cumin, salt, pepper, oil</string>
+        <string name="dish13instructions">Mix grated zucchini with flour, onion, spices. Shape and fry until golden. Serve with chutney or yogurt.</string>
+
+        <string name="dish14">Day 14: Greek Style Filled Bell Peppers</string>
+        <string name="dish14description">Baked bell peppers filled with rice, veggies, and feta.</string>
+        <string name="dish14ingredients">Bell peppers, cooked rice, onion, tomato, spinach, feta cheese, oregano</string>
+        <string name="dish14instructions">Sauté veggies. Mix with rice and seasoning. Stuff peppers, top with cheese, and bake until tender.</string>
+
+        <string name="dish15">Day 15: Veggie Sushi Rolls</string>
+        <string name="dish15description">Healthy sushi rolls packed with colorful vegetables.</string>
+        <string name="dish15ingredients">Sushi rice, cucumber, carrot, avocado, nori sheets, soy sauce, pickled ginger</string>
+        <string name="dish15instructions">Lay nori sheet, spread rice, place veggies, roll tightly, and slice. Serve with soy sauce and ginger.</string>
+
+        <string name="dish16">Day 16: Veggie Quesadilla</string>
+        <string name="dish16description">Crispy tortillas loaded with vegetables and cheese.</string>
+        <string name="dish16ingredients">Tortillas, bell pepper, onion, corn, cheese, taco seasoning, oil</string>
+        <string name="dish16instructions">Sauté veggies with seasoning. Layer tortilla with cheese and veggies. Cover with second tortilla and grill until golden.</string>
+
+        <string name="dish17">Day 17: Lentil and Veggie Stew</string>
+        <string name="dish17description">Hearty stew with red lentils and seasonal vegetables.</string>
+        <string name="dish17ingredients">Red lentils, carrot, potato, celery, tomato, garlic, thyme, salt, pepper, vegetable broth</string>
+        <string name="dish17instructions">Sauté garlic and veggies. Add lentils and broth. Simmer until lentils are soft. Serve hot with bread.</string>
+
+        <string name="dish18">Day 18: Pesto Pasta with veggies</string>
+        <string name="dish18description">Fresh pesto pasta tossed with roasted vegetables.</string>
+        <string name="dish18ingredients">Pasta, zucchini, bell peppers, cherry tomatoes, pesto, olive oil, salt, pepper</string>
+        <string name="dish18instructions">Roast veggies with oil and salt. Boil pasta, mix with pesto and veggies. Serve warm with grated cheese.</string>
+
+        <string name="dish19">Day 19: Rajma Masala</string>
+        <string name="dish19description">Rich North Indian-style kidney bean curry.</string>
+        <string name="dish19ingredients">Kidney beans, onion, tomato, ginger-garlic paste, cumin, turmeric, garam masala, salt</string>
+        <string name="dish19instructions">Cook beans. Sauté onion and spices. Add tomato and beans. Simmer and serve with rice.</string>
+
+        <string name="dish20">Day 20: Grilled Veggie Sandwich</string>
+        <string name="dish20description">Grilled sandwich packed with roasted vegetables and spread.</string>
+        <string name="dish20ingredients">Bread, zucchini, bell pepper, onion, cheese or hummus, mustard, olive oil</string>
+        <string name="dish20instructions">Grill veggies. Spread mustard and hummus on bread. Layer with veggies and cheese. Grill until golden.</string>
+
+        <string name="dish21">Day 21: Vegetable Korma</string>
+        <string name="dish21description">Creamy coconut-based curry with mixed vegetables.</string>
+        <string name="dish21ingredients">Mixed vegetables, coconut milk, onion, tomato, garlic-ginger paste, turmeric, coriander, garam masala</string>
+        <string name="dish21instructions">Sauté onion, garlic, tomato, and spices. Add veggies and coconut milk. Simmer until veggies are tender.</string>
+
+        <string name="dish22">Day 22: Sweet Potato Chaat</string>
+        <string name="dish22description">Tangy, spicy chaat made with sweet potatoes and chutneys.</string>
+        <string name="dish22ingredients">Boiled sweet potatoes, chaat masala, lemon juice, onion, pomegranate, green chutney</string>
+        <string name="dish22instructions">Toss sweet potatoes with spices. Add onion, chutney, lemon juice, and pomegranate. Mix and serve.</string>
+
+        <string name="dish23">Day 23: Moong Dal Tadka</string>
+        <string name="dish23description">Simple and comforting red lentil curry.</string>
+        <string name="dish23ingredients">Red lentils, garlic, cumin, turmeric, tomato, onion, ghee or oil, salt</string>
+        <string name="dish23instructions">Cook dal until soft. Temper garlic, cumin, turmeric in ghee. Add tomato, onion, mix into dal. Simmer and serve.</string>
+
+        <string name="dish24">Day 24: Veggie Noodles</string>
+        <string name="dish24description">Quick stir-fried noodles with colorful vegetables.</string>
+        <string name="dish24ingredients">Noodles, carrot, cabbage, capsicum, onion, soy sauce, vinegar, chili sauce</string>
+        <string name="dish24instructions">Cook noodles. Stir-fry veggies, add sauces. Toss noodles and cook briefly. Serve hot.</string>
+
+        <string name="dish25">Day 25: Moong Dal Chilla</string>
+        <string name="dish25description">Savory protein-rich pancakes made from moong dal batter.</string>
+        <string name="dish25ingredients">Moong dal, ginger, green chili, cumin, onion, coriander, salt, oil</string>
+        <string name="dish25instructions">Blend soaked dal with spices. Add chopped onion and coriander. Cook pancakes on tawa and serve with chutney.</string>
+
+        <string name="dish26">Day 26: Avocado Toast with Chickpeas</string>
+        <string name="dish26description">Toasted bread topped with mashed avocado and spiced chickpeas.</string>
+        <string name="dish26ingredients">Bread, avocado, chickpeas, chili flakes, cumin, lemon juice, salt, pepper</string>
+        <string name="dish26instructions">Mash avocado with salt and lemon. Sauté chickpeas with spices. Spread avocado on toast, top with chickpeas, serve.</string>
+
+        <string name="dish27">Day 27: Classic Caprese Sandwich</string>
+        <string name="dish27description">A fresh, Italian style sandwich with mozzarella, tomato, and basil.</string>
+        <string name="dish27ingredients">Sourdough or ciabatta bread, tomato, fresh mozzarella, fresh basil leaves, balsamic glaze, olive oil, salt and pepper.</string>
+        <string name="dish27instructions">Toast the bread slices lightly. Layer tomato, mozzarella, and basil on one slice. Drizzle with olive oil, balsamic glaze, slat and pepper.</string>
+
+        <string name="dish28">Day 28: Corn Cheese Quesadillas</string>
+        <string name="dish28description">Crispy, golden tortillas stuffed with sweet corn, gooey cheese, and mild spices - a quick and comforting mexican inspired snack.</string>
+        <string name="dish28ingredients">sweet corn boiled, mozzarella or cheddar cheese, onion, capsicum, green chili, chili, flakes, herbs or oregano, salt, butter or oil, Flour tortillas or rotis.</string>
+        <string name="dish28instructions">Mix corn, cheese, onion, capsicum, chili, chili flakes, herbs and salt. Take a tortilla, spread 2 to 3 tbsp of filling on one half, and fold it over into semicircle. Toast the quesadilla using butter or oil until golden brown and the cheese melts. Serve hot with salsa, sour cream.</string>
+
+        <string name="dish29">Day 29: Mediterranean Hummus Bowl</string>
+        <string name="dish29description">A vibrant, healthy bowl featuring creamy hummus, fresh vegetables, grains, and Mediterranean toppings.</string>
+        <string name="dish29ingredients">Hummus, quinoa or couscous, cherry tomatoes, cucumber, red onion, kalamata olives, feta cheese (optional), olive oil, lemon juice, salt, pepper, parsley or mint, optional: falafel, pickled onions, pita</string>
+        <string name="dish29instructions">Spread hummus in a bowl. Add cooked grains and top with chopped vegetables and olives. Sprinkle feta if using. Drizzle with olive oil and lemon juice. Season with salt and pepper. Garnish with herbs and serve with pita or falafel.</string>
+
+        <string name="dish30">Day 30: Veg Manchurian</string>
+        <string name="dish30description">Crispy vegetable balls tossed in a spicy Indo-Chinese sauce — a street food favorite!</string>
+        <string name="dish30ingredients">Cabbage, carrot, capsicum, spring onion, garlic, ginger, green chili, soy sauce, vinegar, chili sauce, all-purpose flour, cornflour, salt, pepper, oil</string>
+        <string name="dish30instructions">Mix shredded veggies with salt, pepper, flour, and cornflour. Shape into balls and deep fry. In a pan, sauté garlic, ginger, chili, and spring onion. Add sauces and water to make gravy. Toss in fried balls, garnish, and serve hot.</string>
+        <string name="dish_image">Dish Image</string>
+        <string name="see_description">See Description</string>
+        <string name="recipe">Recipe</string>
+
+</resources>
